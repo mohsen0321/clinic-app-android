@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.8.7",
-  "sizeBytes": 5868686,
-  "apkUrl": "https://github.com/mohsen0321/clinic-app-android/releases/download/v1.8.7/clinic-1.8.7.apk",
-  "notes": "فحص التحديث عند كل فتحة وعند الرجوع للتطبيق، وبقى يظهر في «عن التطبيق» آخر نتيجة فحص أو سبب الفشل."
+  "versionCode": 26,
+  "versionName": "1.8.8",
+  "sizeBytes": 6288050,
+  "apkUrl": "https://github.com/mohsen0321/clinic-app-android/releases/download/v1.8.8/clinic-1.8.8.apk",
+  "notes": "أيقونة التطبيق بقت بصورة العيادة."
 }
