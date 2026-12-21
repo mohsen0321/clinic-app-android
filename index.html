@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<title>عيادتي — نزّل التطبيق</title>
+<meta name="description" content="نزّل تطبيق عيادتي لحجز مواعيد العيادات ومتابعة حجوزاتك من الموبايل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0f172a;--ink:#e8eef7;--muted:#93a4bd;--teal:#0f766e;--teal-dark:#0b5c56;--line:rgba(255,255,255,.09)}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--navy);color:var(--ink)}
+  body{font-family:Cairo,"Segoe UI",Tahoma,-apple-system,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased;
+    min-height:100dvh;display:flex;flex-direction:column;align-items:center;
+    padding:calc(28px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom))}
+  main{width:100%;max-width:420px;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .mark{width:96px;height:96px;display:block;margin:12px 0 20px}
+  h1{margin:0;font-size:34px;font-weight:700;letter-spacing:.4px}
+  .tag{margin:10px 0 0;color:var(--muted);font-size:15px}
+  .lead{margin:18px 0 0;color:#b9c6d8;font-size:15px;line-height:1.9;max-width:330px}
+  .btn{margin-top:30px;width:100%;display:block;text-align:center;text-decoration:none;
+    background:var(--teal);color:#fff;font-size:17px;font-weight:700;padding:16px 20px;border-radius:16px;
+    box-shadow:0 10px 30px rgba(15,118,110,.28);transition:background .18s ease}
+  .btn:active{background:var(--teal-dark)}
+  .meta{margin:12px 0 0;color:var(--muted);font-size:13px;min-height:20px}
+  .steps{margin:34px 0 0;width:100%;text-align:right;border-top:1px solid var(--line);padding-top:24px}
+  .steps h2{margin:0 0 14px;font-size:15px;font-weight:700;color:#cdd8e6}
+  .steps ol{margin:0;padding:0;list-style:none;counter-reset:s}
+  .steps li{counter-increment:s;position:relative;padding:0 34px 0 0;margin:0 0 14px;color:#b9c6d8;font-size:14px;line-height:1.8}
+  .steps li:before{content:counter(s,arabic-indic);position:absolute;right:0;top:2px;width:22px;height:22px;border-radius:50%;
+    background:rgba(15,118,110,.22);color:#7fd8cd;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .note{margin:22px 0 0;color:#7d8ea6;font-size:12.5px;line-height:1.9;max-width:330px}
+  footer{margin-top:36px;color:#63748c;font-size:12px;line-height:1.9;text-align:center}
+  footer b{color:#93a4bd;font-weight:700;letter-spacing:.3px}
+  a{color:#7fd8cd}
+</style>
+</head>
+<body>
+<main>
+  <svg class="mark" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+    <g transform="translate(15 15) scale(3.75)" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+      <path d="M12 9v6"/><path d="M9 12h6"/>
+    </g>
+  </svg>
+  <h1>عيادتي</h1>
+  <p class="tag">نظام حجز مواعيد العيادات</p>
+  <p class="lead">احجز مع أفضل الأطباء، وتابع مواعيدك السابقة والقادمة من مكان واحد.</p>
+
+  <a class="btn" id="download" href="https://github.com/mohsen0321/clinic-app-android/releases/latest">نزّل التطبيق</a>
+  <p class="meta" id="meta">جاري التحقق من أحدث نسخة…</p>
+
+  <section class="steps">
+    <h2>خطوات التثبيت</h2>
+    <ol>
+      <li>اضغط «نزّل التطبيق» من متصفح الموبايل.</li>
+      <li>لو الموبايل سألك، اسمح للمتصفح بتثبيت التطبيقات (تثبيت من مصدر غير معروف).</li>
+      <li>افتح الملف اللي اتنزّل واضغط «تثبيت».</li>
+      <li>افتح التطبيق وسجّل دخولك، أو اعمل حساب جديد.</li>
+    </ol>
+    <p class="note">التطبيق بيفحص بنفسه لو فيه نسخة أحدث وبيقولك تنزّلها، فمش محتاج ترجع للصفحة دي كل مرة.</p>
+  </section>
+
+  <footer>
+    تصميم وتطوير <b lang="en" dir="ltr">Eng. Mohsen Khaled</b>
+  </footer>
+</main>
+<script>
+(function () {
+  var btn = document.getElementById('download');
+  var meta = document.getElementById('meta');
+  function ar(s){return String(s).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.charAt(+d);});}
+  function size(bytes){
+    var mb = bytes/1048576;
+    var t = mb.toFixed(1).replace('.', '٫');
+    return ar(t) + ' ميجابايت';
+  }
+  fetch('clinic-latest.json', {cache:'no-store'}).then(function(r){
+    if(!r.ok) throw new Error('bad status');
+    return r.json();
+  }).then(function(m){
+    if (m && typeof m.apkUrl === 'string' && /^https?:\/\//.test(m.apkUrl)) btn.href = m.apkUrl;
+    var bits = [];
+    if (m && m.versionName) bits.push('الإصدار ' + ar(m.versionName));
+    if (m && m.sizeBytes) bits.push(size(m.sizeBytes));
+    meta.textContent = bits.length ? bits.join(' · ') : '';
+  }).catch(function(){
+    meta.textContent = 'تقدر تنزّل أحدث نسخة من صفحة الإصدارات';
+  });
+})();
+</script>
+</body>
+</html>
