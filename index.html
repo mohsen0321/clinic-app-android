@@ -78,10 +78,14 @@
     var t = mb.toFixed(1).replace('.', '٫');
     return ar(t) + ' ميجابايت';
   }
-  fetch('clinic-latest.json', {cache:'no-store'}).then(function(r){
-    if(!r.ok) throw new Error('bad status');
-    return r.json();
-  }).then(function(m){
+  var MANIFEST = 'https://raw.githubusercontent.com/mohsen0321/clinic-app-android/main/clinic-latest.json';
+  function load(url){
+    return fetch(url, {cache:'no-store'}).then(function(r){
+      if(!r.ok) throw new Error('bad status');
+      return r.json();
+    });
+  }
+  load(MANIFEST).catch(function(){ return load('clinic-latest.json'); }).then(function(m){
     if (m && typeof m.apkUrl === 'string' && /^https?:\/\//.test(m.apkUrl)) btn.href = m.apkUrl;
     var bits = [];
     if (m && m.versionName) bits.push('الإصدار ' + ar(m.versionName));
