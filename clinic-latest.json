@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.8.8",
-  "sizeBytes": 6288050,
-  "apkUrl": "https://github.com/mohsen0321/clinic-app-android/releases/download/v1.8.8/clinic-1.8.8.apk",
-  "notes": "أيقونة التطبيق بقت بصورة العيادة."
+  "versionCode": 27,
+  "versionName": "1.8.9",
+  "sizeBytes": 6820257,
+  "apkUrl": "https://github.com/mohsen0321/clinic-app-android/releases/download/v1.8.9/clinic-1.8.9.apk",
+  "notes": "تسجيل الدخول بحساب جوجل بقى شغال جوه التطبيق."
 }
